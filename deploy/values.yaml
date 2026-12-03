@@ -48,7 +48,7 @@ networkPolicy:
   egress: none
   toAddresses:
     - { cidr: 192.168.10.0/24, ports: [22] }
-    - { cidr: 192.168.10.110/32, ports: [443] }
+    # (443 to the public names is the Caddy pods: meru-baseline's front-door rule.)
 
 # The whole config, because Warpgate can't read its client secret from anywhere else. clientSecret is at
 # apps/meru/warpgate/eso/warpgate-config, copied from Authentik by the admin script meru-oidc-secret.sh.
